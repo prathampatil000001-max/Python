@@ -15,7 +15,6 @@ print("Random number:", number)
 
 
 import datetime
-
-today = datetime.date.today()
+today= datetime.date.today()
 
 print(today)
