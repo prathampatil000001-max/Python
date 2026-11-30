@@ -18,3 +18,9 @@ import datetime
 today= datetime.date.today()
 
 print(today)
+
+import datetime
+
+current_time = datetime.datetime.now()
+
+print(current_time)
