@@ -12,3 +12,10 @@ import random
 number = random.randint(1, 100)
 
 print("Random number:", number)
+
+
+import datetime
+
+today = datetime.date.today()
+
+print(today)
