@@ -1,0 +1,7 @@
+import math
+
+print(math.sqrt(100))
+print(math.pow(2, 3))
+print(math.factorial(5))
+print(math.ceil(4.3))
+print(math.floor(4.8))
