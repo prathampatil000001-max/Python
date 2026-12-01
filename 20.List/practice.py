@@ -11,3 +11,11 @@ print(numbers)
 names=["Pratham","Sachin","om","Kartik"]
 names.remove("Kartik",)
 print(names)
+
+
+numbers = [10, 20, 30, 40]
+
+del numbers[1]
+
+print(numbers)
+# [10, 30, 40]
