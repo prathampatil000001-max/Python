@@ -42,3 +42,28 @@ fruits = ["apple", "banana", "mango"]
 print("banana" in fruits)      # True
 print("grapes" in fruits)      # False
 print("grapes" not in fruits)  # True
+
+names = ["Aarav", "Diya", "Kabir"]
+
+if "Diya" in names:
+    print("Name found")
+elif"Aarav" in names:
+    print("Aarav name is found ")
+else:
+    print("Name not found")
+
+
+
+list1=["Arav","Diya","Kabir"]
+name=input("Enter Your Name")
+
+if name in list1:
+    print("Duplicate Entry!!")
+else:
+    list1.append(name)
+    print(name)
+
+numbers = [10, 20, 30, 40, 50]
+
+print(numbers[1:4])
+# [20, 30, 40]
