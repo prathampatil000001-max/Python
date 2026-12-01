@@ -20,8 +20,19 @@ del numbers[1]
 print(numbers)
 
 
-numbers = [10, 20, 30]
+# numbers = [10, 20, 30]
 
-numbers.clear()
+# numbers.extend([40])
 
-print(numbers)
+# print(numbers)
+
+numbers = [30, 30, 20, 10]
+
+print(numbers.count(10))  
+print(numbers.index(20)) 
+
+numbers.sort()
+print(numbers)            # [10, 10, 20, 30]
+
+numbers.reverse()
+print(numbers)            # [30, 20, 10, 10]
