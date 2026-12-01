@@ -32,7 +32,13 @@ print(numbers.count(10))
 print(numbers.index(20)) 
 
 numbers.sort()
-print(numbers)            # [10, 10, 20, 30]
+print(numbers)          
 
 numbers.reverse()
-print(numbers)            # [30, 20, 10, 10]
+print(numbers)          
+
+fruits = ["apple", "banana", "mango"]
+
+print("banana" in fruits)      # True
+print("grapes" in fruits)      # False
+print("grapes" not in fruits)  # True
