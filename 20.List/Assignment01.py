@@ -51,3 +51,35 @@ print("Every second element:", every_second)
 # 10]Reverse a list using slicing without changing the original list.
 reversed_numbers = numbers[::-1]
 print("Reversed list:", reversed_numbers)   
+
+#11] Create a nested list containing three rows of three numbers. Print the middle element.
+nested_list = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+print("Middle element:", nested_list[1][1])
+
+# 12] Traverse a 2D list using nested loops and print it in row-and-column format.
+print("2D List in row-and-column format:")
+for row in nested_list:
+    for element in row:
+        print(element, end=" ")
+    print()
+
+
+# 13] Create a 2 × 2 matrix and calculate the sum of all its elements.
+matrix = [[1, 2], [3, 4]]
+total_sum = sum(sum(row) for row in matrix)
+print("Sum of all elements in the matrix:", total_sum)
+
+# 14] Create two 2 × 2 matrices and add them using nested loops.
+matrix1 = [[1, 2], [3, 4]]
+matrix2 = [[5, 6], [7, 8]]
+result_matrix = [[0, 0], [0, 0]]
+
+for i in range(2):
+    for j in range(2):
+        result_matrix[i][j] = matrix1[i][j] + matrix2[i][j]
+
+print("Resultant matrix after addition:")
+for row in result_matrix:
+    for element in row:
+        print(element, end=" ")
+    print()
