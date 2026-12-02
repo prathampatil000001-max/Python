@@ -79,3 +79,11 @@ print(matrix[1])     # [4, 5, 6]
 print(matrix[0][0])  # 1
 print(matrix[1][2])  # 6
 print(matrix[2][1])  # 8
+
+import copy
+numbers=[30,20,[10,30],40]
+newlist=numbers.copy()
+newlist[1]=70
+newlist[2] [0]=50
+print(numbers)
+print(newlist)
