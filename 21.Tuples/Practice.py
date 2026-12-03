@@ -13,3 +13,6 @@ print(fruits[3])   # orange
 
 print(fruits[-1])  # orange
 print(fruits[-2])  # mango
+
+empty_tuple = ()
+print(empty_tuple)
