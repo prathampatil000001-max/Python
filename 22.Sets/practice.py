@@ -6,3 +6,9 @@ number.pop()
 number.clear()
 print(number)
 print(number)
+
+A = {1, 2, 3, 4}
+B = {3, 4, 5}
+print(A | B)
+print(A.union(B))
+# {1, 2, 3, 4, 5} (order may vary)
