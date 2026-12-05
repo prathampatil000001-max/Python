@@ -12,3 +12,7 @@ B = {3, 4, 5}
 print(A | B)
 print(A.union(B))
 # {1, 2, 3, 4, 5} (order may vary)
+
+print(A & B)
+print(A.intersection(B))
+# {3, 4} (order may vary)
