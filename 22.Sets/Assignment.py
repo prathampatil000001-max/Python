@@ -142,3 +142,20 @@ print (len(A.symmetric_difference(B)))
 A={"Python","SQL","Git"}
 B={"Python","Git","HTML"}
 print(A-B)
+
+# Problem 15 — Hard
+# Problem Statement: Given three sets, print the values that appear in exactly two of the sets. Each input set contains unique values. Input:
+
+# 1 2 3 4
+# 2 3 5
+# 3 4 6
+# Output: {2, 4} (any order)
+
+A={1,2,3,4}
+B={2,3,5}
+C={3,4,6}
+
+result=(A.intersection(B),A.intersection(C))
+print( A.union(B, C))
+print( A.symmetric_difference(B))
+print(result)
