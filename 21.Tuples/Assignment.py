@@ -42,3 +42,53 @@ print("mango"in fruits)
 # (4, 6, 8)
 interger=(2,4,6,8,10,12)
 print(interger[1:4])
+
+# Problem 6 — Intermediate
+# Problem Statement: Given two tuples, join them in order and print the resulting tuple. Input:
+
+# (1, 3, 5)
+# (2, 4)
+# Output:
+
+# (1, 3, 5, 2, 4)
+first_number=(1,3,5)
+second_number=(2,4)
+result=first_number +second_number
+print(result)
+
+
+# Problem 7 — Intermediate
+# Problem Statement: Given a tuple and a number, repeat the tuple that many times and print the result. Input:
+
+# ("ha", "ho")
+# 3
+# Output:
+
+# ('ha', 'ho', 'ha', 'ho', 'ha', 'ho')
+repitation =('ha','ha')
+result=repitation*3
+print(result)
+
+# Problem 8 — Intermediate
+# Problem Statement: Given a tuple of numbers and a target number, print how many times the target appears. Input:
+
+# (5, 2, 5, 7, 5, 9)
+# 5
+# Output:
+
+# 3
+
+intergers=(5,2,5,7,5,9)
+print(intergers.count(5))
+
+# Problem 9 — Intermediate
+# Problem Statement: Given a tuple of numbers, print the smallest, largest, and sum of its values, each on a separate line. Input: (14, 3, 9, 6) Output:
+
+# 3
+# 14
+# 32
+
+Given_numbers=(3,4,32)
+print(min(Given_numbers))
+print(max(Given_numbers))
+print(sum(Given_numbers))
