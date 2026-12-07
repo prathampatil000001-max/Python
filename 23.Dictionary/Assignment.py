@@ -11,3 +11,14 @@
 student={"name":"Asha",
         "age":21,"City":"Pune"}
 print(student)
+
+# Problem 2 — Easy
+# Problem Statement: Given a dictionary and a key, print the value for that key. Input:
+
+# {'name': 'Ravi', 'city': 'Pune'}
+# city
+# Output:
+
+# Pune
+student={"name":"Ravi","City":"Pune"}
+print(student)
