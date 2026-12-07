@@ -92,3 +92,37 @@ Given_numbers=(3,4,32)
 print(min(Given_numbers))
 print(max(Given_numbers))
 print(sum(Given_numbers))
+
+
+# Problem 10 — Intermediate
+# Problem Statement: Given a tuple of a person's name, age, and city, unpack the values and print each on a separate line in that order. Input: ("Mina", 21, "Pune") Output:
+
+# Mina
+# 21
+# Pune
+
+address=("Mina",21,"Pune")
+name,age,city=address
+print(name)
+print(age)
+print(city)
+
+# Problem 11 — Challenging
+# Problem Statement: Given a tuple of numbers, print a new tuple with its elements in reverse order using slicing. Input: (3, 6, 9, 12, 15) Output:
+
+# (15, 12, 9, 6, 3)
+numbers=(15,12,9,6,3)
+print(numbers[::-1])
+
+# Problem 12 — Challenging
+# Problem Statement: Given a tuple of numbers, unpack the first value, the middle values, and the last value. Print them on separate lines. The middle values must be printed as a list. Input: (10, 20, 30, 40, 50) Output:
+
+# 10
+# [20, 30, 40]
+# 50
+
+numbers=(10,20,30,40,50)
+first,*middle,last=numbers
+print(first)
+print(middle)
+print(last)
