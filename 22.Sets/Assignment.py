@@ -24,3 +24,13 @@ print(5 in set)
 interger={2,4,6,}
 interger.add(8)
 print(interger)
+
+# Problem 4 — Basic
+# Problem Statement: Given a set and a value, remove the value if it is present. Print the resulting set. The value is guaranteed to be present. Input:
+
+# 10 20 30 40
+# 20
+# Output: {10, 30, 40} (any order)
+number={10,20,30,40}
+number  .remove(20)
+print (number)
