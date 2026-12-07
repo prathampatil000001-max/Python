@@ -84,3 +84,25 @@ A={1,2,3,4}
 B={3,4,5,6}
 print(A^B)
 print(A.symmetric_difference(B))
+
+# Problem 10 — Intermediate
+# Problem Statement: Given a set and a list of values to remove, discard each value if present. Print the remaining set. Missing values must not cause an error. Input:
+
+# 5 10 15 20
+# 10 25
+# Output: {5, 15, 20} (any order)
+A={5,10,15,20}
+B={10,25}
+print(A-B)
+
+# Problem 11 — Hard
+# Problem Statement: Given two sets of student IDs, print the number of IDs that are in both sets. Input:
+
+# 101 102 103 104 105
+# 103 104 105 106
+# Output: 3
+A={101,102,103,104,105}
+B={103,104,105,106}
+resul=(A&B)
+print(len(resul))
+
