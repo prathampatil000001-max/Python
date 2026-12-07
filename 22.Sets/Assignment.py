@@ -34,3 +34,19 @@ print(interger)
 number={10,20,30,40}
 number  .remove(20)
 print (number)
+
+# Problem 5 — Basic
+# Problem Statement: Given a set, print the number of unique values in it. Input: red blue red green blue Output: 3
+colours={"red","blue","red","green","blue"}
+print(len(colours))
+
+# Problem 6 — Intermediate
+# Problem Statement: Given two sets, print their union: all values that appear in either set. Input:
+
+# 1 2 3
+# 3 4 5
+# Output: {1, 2, 3, 4, 5} (any order)
+a={1,2,3}
+b={3,4,5}
+print(a|b)
+print(a.union(b))
