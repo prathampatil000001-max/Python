@@ -146,3 +146,19 @@ print(numbers.index(4))
 numbers=(5,10,15,20)
 numbers=numbers+(25,)
 print(numbers)
+
+# Problem 15 — Challenging
+# Problem Statement: Given two numbers, swap their values using tuple unpacking. Print the swapped values on separate lines. Input:
+
+# 7
+# 12
+# Output:
+
+# 12
+# 7
+
+a=7
+b=20
+a,b=b,a
+print(a)
+print(b)
