@@ -106,3 +106,29 @@ B={103,104,105,106}
 resul=(A&B)
 print(len(resul))
 
+# Problem 12 — Hard
+# Problem Statement: Given two sets, print the values that are in the first set but not the second, followed by the values in the second set but not the first. Print each set on its own line. Input:
+
+# 1 2 3 4
+# 3 4 5 6
+# Output:
+
+# {1, 2} (any order)
+# {5, 6} (any order)
+
+A={1,2,3,4}
+B={3,4,5,6}
+print(A-B)
+print(B-A)
+
+# Problem 13 — Hard
+# Problem Statement: Given two groups of participants, print the number of unique participants who appear in either group. Input:
+
+# Asha Ben Dev
+# Ben Cara Dev Eli
+# Output: 5
+
+A={"Asha","Ben","Dev"}
+B={"Ben","Cara","Dev","Eli"}
+print(A.symmetric_difference(B))
+print (len(A.symmetric_difference(B)))
