@@ -61,3 +61,14 @@ A={2,4,6,8}
 B={1,2,3,4}
 print(A.intersection(B))
 print(A & B)
+
+# Problem 8 — Intermediate
+# Problem Statement: Given two sets, print the difference of the first set minus the second set. Input:
+
+# 1 2 3 4
+# 3 4 5
+# Output: {1, 2} (any order)
+
+A={1,2,3,4}
+B={3,4,5}
+print(A-B)
