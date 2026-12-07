@@ -72,3 +72,15 @@ print(A & B)
 A={1,2,3,4}
 B={3,4,5}
 print(A-B)
+
+# Problem 9 — Intermediate
+# Problem Statement: Given two sets, print their symmetric difference: values that appear in exactly one of the sets. Input:
+
+# 1 2 3 4
+# 3 4 5 6
+# Output: {1, 2, 5, 6} (any order)
+
+A={1,2,3,4}
+B={3,4,5,6}
+print(A^B)
+print(A.symmetric_difference(B))
