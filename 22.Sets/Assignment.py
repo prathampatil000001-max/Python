@@ -132,3 +132,13 @@ A={"Asha","Ben","Dev"}
 B={"Ben","Cara","Dev","Eli"}
 print(A.symmetric_difference(B))
 print (len(A.symmetric_difference(B)))
+
+# Problem 14 — Hard
+# Problem Statement: Given a set of required skills and a set of a candidate's skills, print the missing required skills. Print an empty set if none are missing. Input:
+
+# Python SQL Git
+# Python Git HTML
+# Output: {'SQL'}
+A={"Python","SQL","Git"}
+B={"Python","Git","HTML"}
+print(A-B)
