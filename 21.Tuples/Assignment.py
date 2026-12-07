@@ -137,3 +137,12 @@ print(last)
 # 1
 numbers=(8,4,6,4,2)
 print(numbers.index(4))
+
+# Problem 14 — Challenging
+# Problem Statement: Given a tuple of numbers, create and print a new tuple with the value 25 added to its end. Do not change the original tuple in place. Input: (5, 10, 15, 20) Output:
+
+# (5, 10, 15, 20, 25)
+
+numbers=(5,10,15,20)
+numbers=numbers+(25,)
+print(numbers)
