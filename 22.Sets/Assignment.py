@@ -50,3 +50,14 @@ a={1,2,3}
 b={3,4,5}
 print(a|b)
 print(a.union(b))
+
+# Problem 7 — Intermediate
+# Problem Statement: Given two sets, print their intersection: values that appear in both sets. Input:
+
+# 2 4 6 8
+# 1 2 3 4
+# Output: {2, 4} (any order)
+A={2,4,6,8}
+B={1,2,3,4}
+print(A.intersection(B))
+print(A & B)
