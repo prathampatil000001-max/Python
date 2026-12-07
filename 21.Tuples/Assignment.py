@@ -126,3 +126,14 @@ first,*middle,last=numbers
 print(first)
 print(middle)
 print(last)
+
+# Problem 13 — Challenging
+# Problem Statement: Given a tuple of numbers and a value to find, print the index of the value's first occurrence. Input:
+
+# (8, 4, 6, 4, 2)
+# 4
+# Output:
+
+# 1
+numbers=(8,4,6,4,2)
+print(numbers.index(4))
