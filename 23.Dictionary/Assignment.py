@@ -22,3 +22,12 @@ print(student)
 # Pune
 student={"name":"Ravi","City":"Pune"}
 print(student)
+
+# Problem 3 — Easy
+# Problem Statement: Given a dictionary of a product and its price, update the price and print the dictionary. Input:
+
+# {'item': 'pen', 'price': 10}
+# price = 15
+# Output:
+
+# {'item': 'pen', 'price': 15}
