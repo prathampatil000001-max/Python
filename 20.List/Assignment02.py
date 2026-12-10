@@ -146,16 +146,11 @@ print(list1)
 # 3
 n = int(input())
 numbers = list(map(int, input().split()))
-
 target = int(input())
-
 print(numbers.count(target))
-
 n = int(input())
 numbers = list(map(int, input().split()))
-
 target = int(input())
-
 print(numbers.count(target))
 
 # 12. Sort Numbers
@@ -179,13 +174,10 @@ print(numbers)
 # 21 22 23
 # Output:
 # 21
-rows, cols = map(int, input().split())
-matrix = []
-for i in range(rows):
-    row = list(map(int, input().split()))
-    matrix.append(row)
 
-print(matrix[1][0])
+
+
+
 
 # 14. Sum Each Matrix Row
 # Problem statement: Given a 2 × 3 matrix, print the sum of each row on a separate line.
@@ -197,13 +189,14 @@ print(matrix[1][0])
 # 6
 # 15
 
-rows, cols = map(int, input().split())
-matrix = []
-for i in range(rows):
-    row = list(map(int, input().split()))
-    matrix.append(row)
-for row in matrix:
-    print(sum(row))
+
+
+
+
+
+
+
+
 
 # 15. Add Two Matrices
 # Problem statement: Given two 2 × 2 matrices, add numbers at matching row and column positions. Print the result matrix.
@@ -217,17 +210,3 @@ for row in matrix:
 # 6 8
 # 10 12
 
-rows, cols = map(int, input().split())
-
-matrix1 = []
-matrix2 = []
-for i in range(rows):
-    row = list(map(int, input().split()))
-    matrix1.append(row)
-for i in range(rows):
-    row = list(map(int, input().split()))
-    matrix2.append(row)
-for i in range(rows):
-    for j in range(cols):
-        print(matrix1[i][j] + matrix2[i][j], end=" ")
-    print()
