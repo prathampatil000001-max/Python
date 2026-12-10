@@ -83,3 +83,76 @@ print(student.get("city", "Unknown"))
 # 635
 student={'book':120,'pen':15,'bag':500}
 print(student.get('grade','635'))
+
+# Problem 9 — Moderate
+# Problem Statement: Given two dictionaries, combine them and print the result. If a key appears in both, use the value from the second dictionary. Input:
+# {'a': 1, 'b': 2}
+# {'b': 5, 'c': 3}
+# Output:
+# {'a': 1, 'b': 5, 'c': 3}
+Alphabets_values={'a':1,'b':2,}
+Alphabets_values.update({'b':5,'c':3})
+print(Alphabets_values)
+
+# Problem 10 — Moderate
+# Problem Statement: Given a list of words, count how many times each word appears. Print the word-count dictionary. Input:
+# apple pear apple mango pear apple
+# Output:
+# {'apple': 3, 'pear': 2, 'mango': 1}
+
+
+words = ["apple", "pear", "apple", "mango", "pear", "apple"]
+count = {}
+for i in words:
+    count[i] = words.count(i)
+print(count)
+# Problem 11 — Hard
+# Problem Statement: Given a dictionary of students and their marks, print the name and marks of the student with the highest marks. The highest score is unique. Input:
+
+# {'Asha': 82, 'Ravi': 95, 'Mina': 88}
+# Output:
+
+# Ravi 95
+
+students = {'Asha': 82, 'Ravi': 95, 'Mina': 88}
+
+name = max(students, key=students.get)
+
+print(name, students[name])
+
+# Problem 12 — Hard
+# Problem Statement: Given a dictionary of students with nested dictionaries of subject marks, print the named student's mark in the requested subject. Input:
+
+# {'Asha': {'Math': 90, 'Science': 85}, 'Ravi': {'Math': 78, 'Science': 92}}
+# Ravi
+# Science
+# Output:
+
+# 92
+
+# students = {
+#     'Asha': {'Math': 90, 'Science': 85},
+#     'Ravi': {'Math': 78, 'Science': 92}
+# }
+
+# name = input("Enter student name: ")
+# subject = input("Enter subject: ")
+
+# print(students[name][subject])
+
+
+departments = {
+    'Sales': ['Asha', 'Ravi'],
+    'Tech': ['Mina', 'Ravi']
+}
+
+employees = {}
+
+for department, names in departments.items():
+    for name in names:
+        if name not in employees:
+            employees[name] = []
+        employees[name].append(department)
+
+for name in sorted(employees):
+    print(f"{name}: {', '.join(employees[name])}")
