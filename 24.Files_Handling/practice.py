@@ -1,6 +1,6 @@
 import csv
 
-with open('students.csv', 'r', encoding='utf-8', newline='') as file:
-    reader = csv.DictReader(file)
-    for row in reader:
-        print(row['name'], row['marks'])
+with open('output.csv', 'w', encoding='utf-8', newline='') as file:
+    writer = csv.writer(file)
+    writer.writerow(['name', 'marks'])
+    writer.writerows([['Ravi', 80], ['Neha', 90]])
