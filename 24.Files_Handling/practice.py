@@ -1,4 +1,6 @@
-file=open("output.txt", "a+", encoding="utf-8")
-print(repr(file.read()))
-print(repr(file.read) )
+import csv
 
+with open('students.csv', 'r', encoding='utf-8', newline='') as file:
+    reader = csv.reader(file)
+    for row in reader:
+        print(row)
