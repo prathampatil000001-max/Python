@@ -16,3 +16,36 @@ print(A.union(B))
 print(A & B)
 print(A.intersection(B))
 # {3, 4} (order may vary)
+
+print("Prime numbers from 1 to 100:")
+
+for number in range(1, 101):
+    if number < 2:
+        continue
+
+    is_prime = True
+
+    for i in range(2, number):
+        if number % i == 0:
+            is_prime = False
+            break
+
+    if is_prime:
+        print(number)
+
+
+text = "aabcca"
+character_count = {}
+
+for character in text:
+    if character in character_count:
+        character_count[character] += 1
+    else:
+        character_count[character] = 1
+
+print(character_count)
+
+fruits = {"apple", "pear"}
+fruits.add("mango")
+fruits.add("apple")
+print(fruits)  # Contains apple, pear, and mango
