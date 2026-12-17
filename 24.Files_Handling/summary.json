@@ -1,0 +1,10 @@
+{
+    "IT": {
+        "count": 2,
+        "total_salary": 70000
+    },
+    "HR": {
+        "count": 2,
+        "total_salary": 60000
+    }
+}

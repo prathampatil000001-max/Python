@@ -1,0 +1,5 @@
+[
+    {"name": "Ravi", "marks": {"Python": 80, "Git": 70}},
+    {"name": "Neha", "marks": {"Python": 95, "Git": 85}},
+    {"name": "Amit", "marks": {"Python": 35, "Git": 75}}
+]
