@@ -1,5 +1,118 @@
 {
-    "name": "Priya",
-    "age": 19,
-    "course": "Python"
+  "company": "TechStore",
+  "location": "India",
+  "users": [
+    {
+      "id": 101,
+      "name": "Darsh",
+      "age": 19,
+      "isActive": true,
+      "skills": ["HTML", "CSS", "JavaScript"],
+      "address": {
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "pincode": 382421
+      },
+      "orders": [
+        {
+          "orderId": "ORD101",
+          "product": "Laptop",
+          "category": "Electronics",
+          "price": 55000,
+          "quantity": 1,
+          "status": "Delivered"
+        },
+        {
+          "orderId": "ORD102",
+          "product": "Mouse",
+          "category": "Accessories",
+          "price": 800,
+          "quantity": 2,
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Tarang",
+      "age": 20,
+      "isActive": true,
+      "skills": ["Python", "Java", "SQL"],
+      "address": {
+        "city": "Kalol",
+        "state": "Gujarat",
+        "pincode": 382721
+      },
+      "orders": [
+        {
+          "orderId": "ORD103",
+          "product": "Keyboard",
+          "category": "Accessories",
+          "price": 1500,
+          "quantity": 1,
+          "status": "Delivered"
+        },
+        {
+          "orderId": "ORD104",
+          "product": "Monitor",
+          "category": "Electronics",
+          "price": 12000,
+          "quantity": 2,
+          "status": "Cancelled"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Mohit",
+      "age": 18,
+      "isActive": false,
+      "skills": ["HTML", "React"],
+      "address": {
+        "city": "Gandhinagar",
+        "state": "Gujarat",
+        "pincode": 382010
+      },
+      "orders": [
+        {
+          "orderId": "ORD105",
+          "product": "Headphones",
+          "category": "Accessories",
+          "price": 2500,
+          "quantity": 1,
+          "status": "Delivered"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Krish",
+      "age": 21,
+      "isActive": true,
+      "skills": ["JavaScript", "React", "Node.js"],
+      "address": {
+        "city": "Surat",
+        "state": "Gujarat",
+        "pincode": 395007
+      },
+      "orders": [
+        {
+          "orderId": "ORD106",
+          "product": "Mobile",
+          "category": "Electronics",
+          "price": 30000,
+          "quantity": 1,
+          "status": "Delivered"
+        },
+        {
+          "orderId": "ORD107",
+          "product": "Mouse",
+          "category": "Accessories",
+          "price": 800,
+          "quantity": 1,
+          "status": "Pending"
+        }
+      ]
+    }
+  ]
 }
